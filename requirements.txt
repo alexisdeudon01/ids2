@@ -13,14 +13,14 @@ elasticsearch==8.12.0
 
 # SSH & Network
 paramiko==3.4.0
-requests==2.32.3
+requests==2.33.0
 
 # System & Utils
 psutil==5.9.0
 tqdm==4.66.4
 
 # Database (MySQL connector for Pi monitoring)
-pymysql==1.1.0
+pymysql==1.1.1
 
 # Type hints
 types-requests>=2.31.0
